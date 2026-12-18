@@ -1,0 +1,201 @@
+/* UNSIAO Design · Web 默认主题  ·  设计变量，独立使用，无组件和全局排版重置
+   html[data-theme="light" | "dark"]，省略或设为 auto 跟随系统。
+   在根或局部容器使用 data-density="compact"。触摸屏保留独立点击范围。
+   将文件加载到应用样式之前。跨项目引入时，可统一为变量添加项目前缀。
+*/
+:root {
+  --font-ui: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --type-display: 600 32px/42px var(--font-ui);
+  --type-title: 600 22px/30px var(--font-ui);
+  --type-section: 600 16px/24px var(--font-ui);
+  --type-nav: 500 15px/22px var(--font-ui);
+  --type-body: 400 14px/22px var(--font-ui);
+  --type-reading: 400 17px/30px var(--font-ui);
+  --type-meta: 400 12px/18px var(--font-ui);
+  --type-label: 500 13px/20px var(--font-ui);
+  --type-data: 400 13px/20px var(--font-mono);
+  --tool-gap: 4px;
+  --group-gap: 16px;
+  --float-inset: 16px;
+  --float-backdrop: blur(18px) saturate(120%);
+  --float-opacity: 95%;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --radius-canvas: 20px;
+  --radius-float: 16px;
+  --radius-control: 9px;
+  --radius-small: 6px;
+  --border-width: 1px;
+  --focus-width: 2px;
+  --focus-offset: 2px;
+  --outer-gap: 12px;
+  --gutter: clamp(20px, 2.3vw, 36px);
+  --nav-width: 232px;
+  --rail-width: 68px;
+  --inspector-width: clamp(320px, 26vw, 432px);
+  --reading-width: 40em;
+  --form-width: 600px;
+  --control-h: 36px;
+  --row-h: 48px;
+  --hit-min: 32px;
+  --motion-press: 90ms;
+  --motion-local: 150ms;
+  --motion-panel: 200ms;
+  --ease-out: cubic-bezier(.2,.75,.25,1);
+  --z-sticky: 10;
+  --z-float: 20;
+  --z-drawer: 30;
+  --z-modal: 40;
+  --z-notice: 50;
+}
+[data-density="compact"] {
+  --control-h: 32px;
+  --row-h: 40px;
+}
+@media (max-width: 639px) {
+  :root {
+    --radius-canvas: 14px;
+    --outer-gap: 6px;
+    --gutter: 16px;
+    --type-title: 600 20px/28px var(--font-ui);
+    --type-display: 600 26px/36px var(--font-ui);
+  }
+}
+@media (any-pointer: coarse) {
+  :root, [data-density] {
+    --control-h: 44px;
+    --hit-min: 44px;
+    --row-h: 52px;
+  }
+}
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more), (forced-colors: active) {
+  :root {
+    --float-backdrop: none;
+    --float-opacity: 100%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-press: 0ms;
+    --motion-local: 0ms;
+    --motion-panel: 0ms;
+  }
+}
+:root, [data-theme="light"] {
+  color-scheme: light;
+  --window: #F2F3F5;
+  --canvas: #FFFFFF;
+  --surface: #FFFFFF;
+  --subtle: #F6F7F8;
+  --canvas-border: #DCDFE3;
+  --divider: #E7E9EC;
+  --control-border: #80878E;
+  --text: #191D21;
+  --text-muted: #5B626A;
+  --nav-current: #FFFFFF;
+  --hover: #E8EBEE;
+  --pressed: #DBE0E5;
+  --primary: #202A35;
+  --primary-hover: #313D49;
+  --primary-pressed: #0F1720;
+  --on-primary: #FFFFFF;
+  --accent: #00685F;
+  --accent-soft: #E4F4F1;
+  --focus: #225DBB;
+  --disabled-bg: #ECEFF2;
+  --disabled-text: #59626A;
+  --success: #266447;
+  --success-soft: #E7F4EB;
+  --warning: #805000;
+  --warning-soft: #FFF2D7;
+  --danger: #A23137;
+  --danger-soft: #FCEBED;
+  --destructive: #A23137;
+  --on-destructive: #FFFFFF;
+  --scrim: rgb(18 34 52 / 34%);
+  --shadow-canvas: 0 1px 3px rgb(20 40 66 / 5%);
+  --shadow-float: 0 8px 28px rgb(20 40 66 / 12%);
+  --shadow-dialog: 0 18px 60px rgb(20 40 66 / 20%);
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --window: #111315;
+  --canvas: #1A1D20;
+  --surface: #24282C;
+  --subtle: #222629;
+  --canvas-border: #373C41;
+  --divider: #303539;
+  --control-border: #8B969F;
+  --text: #F1F3F5;
+  --text-muted: #AEB7BF;
+  --nav-current: #2B3035;
+  --hover: #30363B;
+  --pressed: #3B4147;
+  --primary: #E7EDF4;
+  --primary-hover: #FFFFFF;
+  --primary-pressed: #C4D1DF;
+  --on-primary: #192028;
+  --accent: #83DFCF;
+  --accent-soft: #193933;
+  --focus: #9AC2FF;
+  --disabled-bg: #272E34;
+  --disabled-text: #A8B4BF;
+  --success: #92D8AF;
+  --success-soft: #19392D;
+  --warning: #F3C478;
+  --warning-soft: #40301B;
+  --danger: #FFA3A3;
+  --danger-soft: #44252D;
+  --destructive: #FFA3A3;
+  --on-destructive: #40161B;
+  --scrim: rgb(1 6 12 / 62%);
+  --shadow-canvas: 0 1px 4px rgb(0 0 0 / 16%);
+  --shadow-float: 0 10px 32px rgb(0 0 0 / 32%);
+  --shadow-dialog: 0 18px 64px rgb(0 0 0 / 42%);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]), [data-theme="auto"] {
+    color-scheme: dark;
+    --window: #111315;
+    --canvas: #1A1D20;
+    --surface: #24282C;
+    --subtle: #222629;
+    --canvas-border: #373C41;
+    --divider: #303539;
+    --control-border: #8B969F;
+    --text: #F1F3F5;
+    --text-muted: #AEB7BF;
+    --nav-current: #2B3035;
+    --hover: #30363B;
+    --pressed: #3B4147;
+    --primary: #E7EDF4;
+    --primary-hover: #FFFFFF;
+    --primary-pressed: #C4D1DF;
+    --on-primary: #192028;
+    --accent: #83DFCF;
+    --accent-soft: #193933;
+    --focus: #9AC2FF;
+    --disabled-bg: #272E34;
+    --disabled-text: #A8B4BF;
+    --success: #92D8AF;
+    --success-soft: #19392D;
+    --warning: #F3C478;
+    --warning-soft: #40301B;
+    --danger: #FFA3A3;
+    --danger-soft: #44252D;
+    --destructive: #FFA3A3;
+    --on-destructive: #40161B;
+    --scrim: rgb(1 6 12 / 62%);
+    --shadow-canvas: 0 1px 4px rgb(0 0 0 / 16%);
+    --shadow-float: 0 10px 32px rgb(0 0 0 / 32%);
+    --shadow-dialog: 0 18px 64px rgb(0 0 0 / 42%);
+  }
+}
