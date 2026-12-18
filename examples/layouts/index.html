@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>设计灵感 · UNSIAO Design</title>
+  <link rel="stylesheet" href="../../tokens/web.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header class="mast wrap">
+  <a href="#home" id="home" aria-label="UNSIAO Design 布局目录"><i aria-hidden="true"></i>UNSIAO <span>Design</span></a>
+  <button id="theme" class="linebtn">深色模式</button>
+</header>
+<main class="wrap">
+  <section id="gallery">
+    <div class="lead">
+      <h1 tabindex="-1" id="heading">一场活动，四种开场</h1>
+      <p>同样的时间、地点与主题。你想让人先感受到氛围，还是先看清日程？</p>
+    </div>
+    <a class="jump" href="#layouts">看 12 种页面布局 ↓</a>
+    <div id="covers"></div>
+    <div class="lead" id="layouts"><h2>换个方式组织内容</h2><p>12 种可以亲手试的布局。换个导航、宽度或视觉风格，看看更喜欢哪种组合。</p></div>
+    <div id="filters" class="row" role="group" aria-label="按任务筛选布局"></div>
+    <div id="tiles"></div>
+  </section>
+  <section id="example" hidden>
+    <div class="row ends trail">
+      <a id="back" href="#home">← 灵感目录</a>
+      <div class="row"><a id="prev" href="#12">上一例</a><span id="counter"></span><a id="next" href="#02">下一例</a></div>
+    </div>
+    <div class="context">
+      <div><h1 tabindex="-1" id="name"></h1><p id="intro"></p></div>
+      <div class="row options">
+        <label>视觉<select id="skin"><option value="ink">清浅</option><option value="paper">纸刊</option><option value="cobalt">蓝调</option></select></label>
+        <label>导航<select id="shell"><option value="auto">随示例</option><option value="top">顶栏</option><option value="side">侧栏</option><option value="foot">底栏</option><option value="none">无常驻导航</option></select></label>
+        <label>可用宽度<select id="width"><option value="auto">自适应</option><option value="768">平板 · 768</option><option value="390">手机 · 390</option><option value="320">窄屏 · 320</option></select></label>
+      </div>
+    </div>
+    <div class="previewZone">
+      <div id="device">
+        <div class="layout">
+          <button id="opener" aria-expanded="false" aria-controls="demoNav">页面菜单</button>
+          <nav id="demoNav" aria-label="示例中的导航">
+            <button data-tab="body" aria-pressed="true">示例</button>
+            <button data-tab="guide">用法</button>
+            <button data-tab="test">想一想</button>
+          </nav>
+          <div id="region">
+            <div id="body"></div>
+            <section id="guide" hidden></section>
+            <section id="test" hidden></section>
+          </div>
+        </div>
+      </div>
+      <div id="scale"></div>
+    </div>
+    <div id="notes" class="tips"></div>
+    <button class="linebtn" id="reset">重新体验</button>
+  </section>
+</main>
+<footer class="wrap">UNSIAO.Ltd &nbsp; / &nbsp; 设计灵感　所有数据均为示例，操作仅在本页生效，刷新后重置。</footer>
+<noscript>交互示例需要浏览器开启 JavaScript。布局图谱与图解也可在仓库的 docs/layouts/ 中阅读。</noscript>
+</body>
+</html>

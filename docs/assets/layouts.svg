@@ -1,0 +1,309 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 1200 944" width="1200" height="944" font-family="system-ui, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title id="title">UNSIAO Design · 12 种主体布局</title><desc id="desc">展示长页、单栏阅读、居中单任务、分步向导、资源图库、数据表格、列表与详情、并排对照、数据概览、分组看板、对话时间流、全幅编辑器。深色表示标题，青色表示重要内容与操作。</desc>
+<rect x="0" y="0" width="1200" height="944" rx="0" fill="#F5F7F8"/>
+<g transform="translate(24 16)">
+<rect x="0" y="0" width="352" height="156" rx="10" fill="#FFFFFF" stroke="#D7DFE3"/>
+<rect x="15" y="13" width="40" height="6" rx="3.0" fill="#243443"/>
+<rect x="217" y="14" width="19" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="247" y="14" width="19" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="277" y="14" width="19" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="308" y="12" width="26" height="9" rx="4.5" fill="#00685F"/>
+<rect x="16" y="30" width="320" height="1" rx="0.5" fill="#EDF1F3"/>
+<rect x="19" y="50" width="42" height="4" rx="2.0" fill="#00685F"/>
+<rect x="19" y="63" width="114" height="10" rx="5.0" fill="#243443"/>
+<rect x="19" y="84" width="129" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="19" y="95" width="83" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="19" y="113" width="54" height="17" rx="5" fill="#00685F"/>
+<rect x="170" y="43" width="165" height="94" rx="4" fill="#CCEBE4"/>
+<path fill="#00685F" d="M176 132l49.5 -45.12 23.1 16.919999999999998 26.400000000000002 -28.2 L329 132Z"/>
+<circle cx="209.6" cy="67.44" r="7.2379999999999995" fill="#FFFFFF"/>
+<text x="1" y="190" fill="#00685F" font-size="16" font-weight="650" text-anchor="start">01</text>
+<text x="34" y="190" fill="#243443" font-size="19" font-weight="650" text-anchor="start">展示长页</text>
+<text x="351" y="190" fill="#576672" font-size="15" font-weight="400" text-anchor="end">了解服务</text>
+</g>
+<g transform="translate(424 16)">
+<rect x="0" y="0" width="352" height="156" rx="10" fill="#FFFFFF" stroke="#D7DFE3"/>
+<rect x="16" y="15" width="22" height="5" rx="2.5" fill="#C5CFD4"/>
+<rect x="88" y="19" width="116" height="10" rx="5.0" fill="#243443"/>
+<rect x="88" y="36" width="63" height="4" rx="2.0" fill="#00685F"/>
+<rect x="88" y="54" width="176" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="88" y="65" width="170" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="88" y="76" width="152" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="88" y="87" width="94" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="88" y="104" width="76" height="6" rx="3.0" fill="#243443"/>
+<rect x="88" y="120" width="173" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="88" y="131" width="120" height="4" rx="2.0" fill="#C5CFD4"/>
+<text x="1" y="190" fill="#00685F" font-size="16" font-weight="650" text-anchor="start">02</text>
+<text x="34" y="190" fill="#243443" font-size="19" font-weight="650" text-anchor="start">单栏阅读</text>
+<text x="351" y="190" fill="#576672" font-size="15" font-weight="400" text-anchor="end">专注阅读</text>
+</g>
+<g transform="translate(824 16)">
+<rect x="0" y="0" width="352" height="156" rx="10" fill="#FFFFFF" stroke="#D7DFE3"/>
+<rect x="103" y="15" width="146" height="126" rx="8" fill="#FFFFFF" stroke="#CCD6DA"/>
+<rect x="120" y="31" width="74" height="7" rx="3.5" fill="#243443"/>
+<rect x="120" y="50" width="32" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="120" y="60" width="110" height="19" rx="4" fill="#FFFFFF" stroke="#C5CFD4"/>
+<rect x="126" y="67" width="55" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="120" y="88" width="110" height="19" rx="4" fill="#00685F"/>
+<rect x="155" y="95" width="40" height="4" rx="2.0" fill="#FFFFFF"/>
+<rect x="148" y="119" width="55" height="4" rx="2.0" fill="#C5CFD4"/>
+<text x="1" y="190" fill="#00685F" font-size="16" font-weight="650" text-anchor="start">03</text>
+<text x="34" y="190" fill="#243443" font-size="19" font-weight="650" text-anchor="start">居中单任务</text>
+<text x="351" y="190" fill="#576672" font-size="15" font-weight="400" text-anchor="end">快速办理</text>
+</g>
+<g transform="translate(24 252)">
+<rect x="0" y="0" width="352" height="156" rx="10" fill="#FFFFFF" stroke="#D7DFE3"/>
+<circle cx="64" cy="26" r="7" fill="#00685F"/>
+<rect x="77" y="24" width="30" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="116" y="25" width="23" height="2" rx="1.0" fill="#64AFA0"/>
+<circle cx="159" cy="26" r="7" fill="#00685F"/>
+<rect x="172" y="24" width="30" height="4" rx="2.0" fill="#243443"/>
+<rect x="211" y="25" width="23" height="2" rx="1.0" fill="#C5CFD4"/>
+<circle cx="254" cy="26" r="7" fill="#C5CFD4"/>
+<rect x="267" y="24" width="30" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="60" y="52" width="92" height="7" rx="3.5" fill="#243443"/>
+<rect x="60" y="70" width="229" height="18" rx="3" fill="#CCEBE4"/>
+<circle cx="71" cy="79" r="4" fill="#00685F"/>
+<rect x="81" y="77" width="73" height="4" rx="2.0" fill="#00685F"/>
+<rect x="60" y="93" width="229" height="18" rx="3" fill="#EDF1F3"/>
+<circle cx="71" cy="102" r="4" fill="#C5CFD4"/>
+<rect x="81" y="100" width="73" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="61" y="128" width="32" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="230" y="121" width="59" height="16" rx="3" fill="#00685F"/>
+<text x="1" y="190" fill="#00685F" font-size="16" font-weight="650" text-anchor="start">04</text>
+<text x="34" y="190" fill="#243443" font-size="19" font-weight="650" text-anchor="start">分步向导</text>
+<text x="351" y="190" fill="#576672" font-size="15" font-weight="400" text-anchor="end">逐步确认</text>
+</g>
+<g transform="translate(424 252)">
+<rect x="0" y="0" width="352" height="156" rx="10" fill="#FFFFFF" stroke="#D7DFE3"/>
+<rect x="14" y="12" width="70" height="7" rx="3.5" fill="#243443"/>
+<rect x="275" y="12" width="60" height="7" rx="3.5" fill="#C5CFD4"/>
+<rect x="14" y="31" width="101" height="40" rx="4" fill="#CCEBE4"/>
+<path fill="#00685F" d="M20 66l30.299999999999997 -19.2 14.14 7.199999999999999 16.16 -12.0 L109 66Z"/>
+<circle cx="38.239999999999995" cy="41.4" r="3.08" fill="#FFFFFF"/>
+<rect x="14" y="77" width="44" height="4" rx="2.0" fill="#243443"/>
+<rect x="125" y="31" width="101" height="40" rx="4" fill="#EDF1F3"/>
+<path fill="#A7B5BF" d="M131 66l30.299999999999997 -19.2 14.14 7.199999999999999 16.16 -12.0 L220 66Z"/>
+<circle cx="149.24" cy="41.4" r="3.08" fill="#FFFFFF"/>
+<rect x="125" y="77" width="44" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="236" y="31" width="101" height="40" rx="4" fill="#E8EBEC"/>
+<path fill="#496273" d="M242 66l30.299999999999997 -19.2 14.14 7.199999999999999 16.16 -12.0 L331 66Z"/>
+<circle cx="260.24" cy="41.4" r="3.08" fill="#FFFFFF"/>
+<rect x="236" y="77" width="44" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="14" y="92" width="101" height="40" rx="4" fill="#CCEBE4"/>
+<path fill="#64AFA0" d="M20 127l30.299999999999997 -19.2 14.14 7.199999999999999 16.16 -12.0 L109 127Z"/>
+<circle cx="38.239999999999995" cy="102.4" r="3.08" fill="#FFFFFF"/>
+<rect x="14" y="138" width="44" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="125" y="92" width="101" height="40" rx="4" fill="#EDF1F3"/>
+<path fill="#243443" d="M131 127l30.299999999999997 -19.2 14.14 7.199999999999999 16.16 -12.0 L220 127Z"/>
+<circle cx="149.24" cy="102.4" r="3.08" fill="#FFFFFF"/>
+<rect x="125" y="138" width="44" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="236" y="92" width="101" height="40" rx="4" fill="#E8EBEC"/>
+<path fill="#A0B5BC" d="M242 127l30.299999999999997 -19.2 14.14 7.199999999999999 16.16 -12.0 L331 127Z"/>
+<circle cx="260.24" cy="102.4" r="3.08" fill="#FFFFFF"/>
+<rect x="236" y="138" width="44" height="4" rx="2.0" fill="#C5CFD4"/>
+<text x="1" y="190" fill="#00685F" font-size="16" font-weight="650" text-anchor="start">05</text>
+<text x="34" y="190" fill="#243443" font-size="19" font-weight="650" text-anchor="start">资源图库</text>
+<text x="351" y="190" fill="#576672" font-size="15" font-weight="400" text-anchor="end">按图查找</text>
+</g>
+<g transform="translate(824 252)">
+<rect x="0" y="0" width="352" height="156" rx="10" fill="#FFFFFF" stroke="#D7DFE3"/>
+<rect x="5" y="5" width="62" height="146" rx="6" fill="#EDF1F3"/>
+<rect x="13" y="17" width="36" height="6" rx="3.0" fill="#243443"/>
+<rect x="10" y="32" width="52" height="15" rx="3" fill="#FFFFFF"/>
+<rect x="16" y="37" width="32" height="4" rx="2.0" fill="#00685F"/>
+<rect x="16" y="57" width="35" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="16" y="73" width="27" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="16" y="89" width="39" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="16" y="105" width="33" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="81" y="17" width="69" height="8" rx="4.0" fill="#243443"/>
+<rect x="290" y="13" width="46" height="14" rx="3" fill="#00685F"/>
+<rect x="81" y="36" width="256" height="16" rx="3" fill="#EDF1F3"/>
+<rect x="88" y="41" width="7" height="7" rx="1" fill="#C5CFD4"/>
+<rect x="106" y="42" width="62" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="197" y="42" width="36" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="252" y="42" width="27" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="304" y="42" width="25" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="88" y="62" width="7" height="7" rx="1" fill="#C5CFD4"/>
+<rect x="106" y="63" width="62" height="4" rx="2.0" fill="#243443"/>
+<rect x="197" y="63" width="36" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="252" y="63" width="27" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="304" y="63" width="25" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="81" y="77" width="256" height="18" rx="3" fill="#CCEBE4"/>
+<rect x="88" y="83" width="7" height="7" rx="1" fill="#00685F"/>
+<rect x="106" y="84" width="62" height="4" rx="2.0" fill="#243443"/>
+<rect x="197" y="84" width="36" height="4" rx="2.0" fill="#00685F"/>
+<rect x="252" y="84" width="27" height="4" rx="2.0" fill="#00685F"/>
+<rect x="304" y="84" width="25" height="4" rx="2.0" fill="#00685F"/>
+<rect x="88" y="104" width="7" height="7" rx="1" fill="#C5CFD4"/>
+<rect x="106" y="105" width="62" height="4" rx="2.0" fill="#243443"/>
+<rect x="197" y="105" width="36" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="252" y="105" width="27" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="304" y="105" width="25" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="88" y="125" width="7" height="7" rx="1" fill="#C5CFD4"/>
+<rect x="106" y="126" width="62" height="4" rx="2.0" fill="#243443"/>
+<rect x="197" y="126" width="36" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="252" y="126" width="27" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="304" y="126" width="25" height="4" rx="2.0" fill="#C5CFD4"/>
+<text x="1" y="190" fill="#00685F" font-size="16" font-weight="650" text-anchor="start">06</text>
+<text x="34" y="190" fill="#243443" font-size="19" font-weight="650" text-anchor="start">数据表格</text>
+<text x="351" y="190" fill="#576672" font-size="15" font-weight="400" text-anchor="end">排序与批量</text>
+</g>
+<g transform="translate(24 488)">
+<rect x="0" y="0" width="352" height="156" rx="10" fill="#FFFFFF" stroke="#D7DFE3"/>
+<rect x="5" y="5" width="125" height="146" rx="6" fill="#EDF1F3"/>
+<circle cx="24" cy="24" r="7" fill="#C5CFD4"/>
+<rect x="39" y="17" width="62" height="4" rx="2.0" fill="#243443"/>
+<rect x="39" y="27" width="74" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="11" y="44" width="113" height="29" rx="4" fill="#CCEBE4"/>
+<circle cx="24" cy="57" r="7" fill="#00685F"/>
+<rect x="39" y="50" width="62" height="4" rx="2.0" fill="#243443"/>
+<rect x="39" y="60" width="74" height="4" rx="2.0" fill="#00685F"/>
+<circle cx="24" cy="90" r="7" fill="#C5CFD4"/>
+<rect x="39" y="83" width="62" height="4" rx="2.0" fill="#243443"/>
+<rect x="39" y="93" width="74" height="4" rx="2.0" fill="#C5CFD4"/>
+<circle cx="24" cy="123" r="7" fill="#C5CFD4"/>
+<rect x="39" y="116" width="62" height="4" rx="2.0" fill="#243443"/>
+<rect x="39" y="126" width="74" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="148" y="20" width="93" height="9" rx="4.5" fill="#243443"/>
+<rect x="148" y="39" width="62" height="4" rx="2.0" fill="#00685F"/>
+<rect x="148" y="62" width="180" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="148" y="73" width="149" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="148" y="84" width="174" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="148" y="95" width="107" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="278" y="121" width="54" height="17" rx="3" fill="#00685F"/>
+<text x="1" y="190" fill="#00685F" font-size="16" font-weight="650" text-anchor="start">07</text>
+<text x="34" y="190" fill="#243443" font-size="19" font-weight="650" text-anchor="start">列表与详情</text>
+<text x="351" y="190" fill="#576672" font-size="15" font-weight="400" text-anchor="end">连续处理</text>
+</g>
+<g transform="translate(424 488)">
+<rect x="0" y="0" width="352" height="156" rx="10" fill="#FFFFFF" stroke="#D7DFE3"/>
+<rect x="176" y="15" width="1" height="126" rx="63.0" fill="#C5CFD4"/>
+<rect x="17" y="19" width="53" height="8" rx="4.0" fill="#243443"/>
+<rect x="17" y="40" width="139" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="17" y="51" width="114" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="15" y="62" width="144" height="31" rx="3" fill="#EDF1F3"/>
+<rect x="22" y="70" width="90" height="4" rx="2.0" fill="#243443"/>
+<rect x="22" y="81" width="74" height="4" rx="2.0" fill="#243443"/>
+<rect x="17" y="107" width="132" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="17" y="118" width="107" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="17" y="129" width="84" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="186" y="19" width="53" height="8" rx="4.0" fill="#243443"/>
+<rect x="186" y="40" width="139" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="186" y="51" width="114" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="184" y="62" width="144" height="31" rx="3" fill="#CCEBE4"/>
+<rect x="191" y="70" width="115" height="4" rx="2.0" fill="#00685F"/>
+<rect x="191" y="81" width="74" height="4" rx="2.0" fill="#00685F"/>
+<rect x="186" y="107" width="132" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="186" y="118" width="107" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="186" y="129" width="84" height="4" rx="2.0" fill="#C5CFD4"/>
+<text x="1" y="190" fill="#00685F" font-size="16" font-weight="650" text-anchor="start">08</text>
+<text x="34" y="190" fill="#243443" font-size="19" font-weight="650" text-anchor="start">并排对照</text>
+<text x="351" y="190" fill="#576672" font-size="15" font-weight="400" text-anchor="end">判断差异</text>
+</g>
+<g transform="translate(824 488)">
+<rect x="0" y="0" width="352" height="156" rx="10" fill="#FFFFFF" stroke="#D7DFE3"/>
+<rect x="17" y="13" width="82" height="7" rx="3.5" fill="#243443"/>
+<rect x="277" y="13" width="51" height="4" rx="2.0" fill="#00685F"/>
+<rect x="17" y="34" width="41" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="17" y="45" width="62" height="10" rx="5.0" fill="#243443"/>
+<rect x="125" y="34" width="41" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="125" y="45" width="62" height="10" rx="5.0" fill="#00685F"/>
+<rect x="233" y="34" width="41" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="233" y="45" width="62" height="10" rx="5.0" fill="#243443"/>
+<rect x="17" y="68" width="194" height="71" rx="3" fill="#EDF1F3"/>
+<path d="M24 120L53 106 81 112 106 88 139 103 170 81 204 88" stroke="#00685F" stroke-width="3" fill="none"/>
+<circle cx="230" cy="76" r="3" fill="#00685F"/>
+<rect x="240" y="74" width="82" height="4" rx="2.0" fill="#243443"/>
+<circle cx="230" cy="94" r="3" fill="#C5CFD4"/>
+<rect x="240" y="92" width="76" height="4" rx="2.0" fill="#C5CFD4"/>
+<circle cx="230" cy="112" r="3" fill="#C5CFD4"/>
+<rect x="240" y="110" width="70" height="4" rx="2.0" fill="#C5CFD4"/>
+<circle cx="230" cy="130" r="3" fill="#C5CFD4"/>
+<rect x="240" y="128" width="64" height="4" rx="2.0" fill="#C5CFD4"/>
+<text x="1" y="190" fill="#00685F" font-size="16" font-weight="650" text-anchor="start">09</text>
+<text x="34" y="190" fill="#243443" font-size="19" font-weight="650" text-anchor="start">数据概览</text>
+<text x="351" y="190" fill="#576672" font-size="15" font-weight="400" text-anchor="end">发现变化</text>
+</g>
+<g transform="translate(24 724)">
+<rect x="0" y="0" width="352" height="156" rx="10" fill="#FFFFFF" stroke="#D7DFE3"/>
+<rect x="14" y="13" width="102" height="130" rx="5" fill="#EDF1F3"/>
+<rect x="22" y="23" width="51" height="5" rx="2.5" fill="#243443"/>
+<circle cx="102" cy="26" r="4" fill="#C5CFD4"/>
+<rect x="20" y="39" width="90" height="28" rx="3" fill="#FFFFFF"/>
+<rect x="27" y="45" width="51" height="4" rx="2.0" fill="#243443"/>
+<rect x="27" y="56" width="31" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="20" y="73" width="90" height="28" rx="3" fill="#FFFFFF"/>
+<rect x="27" y="79" width="51" height="4" rx="2.0" fill="#243443"/>
+<rect x="27" y="90" width="31" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="20" y="107" width="90" height="28" rx="3" fill="#FFFFFF"/>
+<rect x="27" y="113" width="51" height="4" rx="2.0" fill="#243443"/>
+<rect x="27" y="124" width="31" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="124" y="13" width="102" height="130" rx="5" fill="#EDF1F3"/>
+<rect x="132" y="23" width="51" height="5" rx="2.5" fill="#243443"/>
+<circle cx="212" cy="26" r="4" fill="#00685F"/>
+<rect x="130" y="39" width="90" height="28" rx="3" fill="#CCEBE4"/>
+<rect x="137" y="45" width="51" height="4" rx="2.0" fill="#00685F"/>
+<rect x="137" y="56" width="31" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="130" y="73" width="90" height="28" rx="3" fill="#FFFFFF"/>
+<rect x="137" y="79" width="51" height="4" rx="2.0" fill="#243443"/>
+<rect x="137" y="90" width="31" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="234" y="13" width="102" height="130" rx="5" fill="#EDF1F3"/>
+<rect x="242" y="23" width="51" height="5" rx="2.5" fill="#243443"/>
+<circle cx="322" cy="26" r="4" fill="#C5CFD4"/>
+<rect x="240" y="39" width="90" height="28" rx="3" fill="#FFFFFF"/>
+<rect x="247" y="45" width="51" height="4" rx="2.0" fill="#243443"/>
+<rect x="247" y="56" width="31" height="4" rx="2.0" fill="#C5CFD4"/>
+<text x="1" y="190" fill="#00685F" font-size="16" font-weight="650" text-anchor="start">10</text>
+<text x="34" y="190" fill="#243443" font-size="19" font-weight="650" text-anchor="start">分组看板</text>
+<text x="351" y="190" fill="#576672" font-size="15" font-weight="400" text-anchor="end">推进阶段</text>
+</g>
+<g transform="translate(424 724)">
+<rect x="0" y="0" width="352" height="156" rx="10" fill="#FFFFFF" stroke="#D7DFE3"/>
+<circle cx="49" cy="23" r="6" fill="#00685F"/>
+<rect x="62" y="13" width="159" height="24" rx="6" fill="#EDF1F3"/>
+<rect x="72" y="23" width="126" height="4" rx="2.0" fill="#243443"/>
+<rect x="165" y="44" width="130" height="24" rx="6" fill="#CCEBE4"/>
+<rect x="175" y="54" width="85" height="4" rx="2.0" fill="#00685F"/>
+<circle cx="49" cy="82" r="6" fill="#00685F"/>
+<rect x="62" y="72" width="179" height="32" rx="6" fill="#EDF1F3"/>
+<rect x="72" y="82" width="126" height="4" rx="2.0" fill="#243443"/>
+<rect x="72" y="92" width="70" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="43" y="116" width="266" height="28" rx="13" fill="#FFFFFF" stroke="#C5CFD4"/>
+<rect x="56" y="128" width="49" height="4" rx="2.0" fill="#C5CFD4"/>
+<circle cx="293" cy="130" r="9" fill="#00685F"/>
+<text x="1" y="190" fill="#00685F" font-size="16" font-weight="650" text-anchor="start">11</text>
+<text x="34" y="190" fill="#243443" font-size="19" font-weight="650" text-anchor="start">对话时间流</text>
+<text x="351" y="190" fill="#576672" font-size="15" font-weight="400" text-anchor="end">持续提问</text>
+</g>
+<g transform="translate(824 724)">
+<rect x="0" y="0" width="352" height="156" rx="10" fill="#FFFFFF" stroke="#D7DFE3"/>
+<rect x="6" y="6" width="340" height="144" rx="6" fill="#EDF1F3"/>
+<rect x="131" y="11" width="90" height="16" rx="5" fill="#FFFFFF"/>
+<circle cx="146" cy="19" r="3" fill="#00685F"/>
+<circle cx="165" cy="19" r="3" fill="#C5CFD4"/>
+<circle cx="184" cy="19" r="3" fill="#C5CFD4"/>
+<circle cx="203" cy="19" r="3" fill="#C5CFD4"/>
+<rect x="15" y="39" width="19" height="87" rx="6" fill="#FFFFFF"/>
+<circle cx="25" cy="52" r="3" fill="#243443"/>
+<circle cx="25" cy="67" r="3" fill="#00685F"/>
+<circle cx="25" cy="82" r="3" fill="#243443"/>
+<circle cx="25" cy="97" r="3" fill="#243443"/>
+<circle cx="25" cy="112" r="3" fill="#243443"/>
+<rect x="104" y="40" width="136" height="91" rx="4" fill="#CCEBE4"/>
+<path fill="#00685F" d="M110 126l40.8 -43.68 19.040000000000003 16.38 21.76 -27.3 L234 126Z"/>
+<circle cx="136.64" cy="63.66" r="7.007" fill="#FFFFFF"/>
+<rect x="101" y="37" width="6" height="6" rx="1" fill="#FFFFFF" stroke="#00685F"/>
+<rect x="101" y="128" width="6" height="6" rx="1" fill="#FFFFFF" stroke="#00685F"/>
+<rect x="237" y="37" width="6" height="6" rx="1" fill="#FFFFFF" stroke="#00685F"/>
+<rect x="237" y="128" width="6" height="6" rx="1" fill="#FFFFFF" stroke="#00685F"/>
+<rect x="265" y="67" width="71" height="74" rx="6" fill="#FFFFFF"/>
+<rect x="273" y="79" width="29" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="273" y="90" width="53" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="273" y="101" width="42" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="273" y="112" width="51" height="4" rx="2.0" fill="#C5CFD4"/>
+<rect x="273" y="125" width="32" height="4" rx="2.0" fill="#00685F"/>
+<text x="1" y="190" fill="#00685F" font-size="16" font-weight="650" text-anchor="start">12</text>
+<text x="34" y="190" fill="#243443" font-size="19" font-weight="650" text-anchor="start">全幅编辑器</text>
+<text x="351" y="190" fill="#576672" font-size="15" font-weight="400" text-anchor="end">专注创作</text>
+</g>
+</svg>
